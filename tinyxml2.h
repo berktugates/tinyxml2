@@ -746,7 +746,7 @@ public:
     */
     void SetValue( const char* val, bool staticMem=false );
 
-    /// Gets the line number the node is in, if the document was parsed from a file.
+    /// Gets the line number of the node in the parsed XML, whether loaded from a file or parsed from memory.
     int GetLineNum() const { return _parseLineNum; }
 
     /// Get the parent of this node on the DOM.
@@ -1145,7 +1145,7 @@ public:
     /// The value of the attribute.
     const char* Value() const;
 
-    /// Gets the line number the attribute is in, if the document was parsed from a file.
+    /// Gets the line number of the attribute in the parsed XML, whether loaded from a file or parsed from memory.
     int GetLineNum() const { return _parseLineNum; }
 
     /// The next attribute in the list.
